@@ -27,12 +27,6 @@
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-IT Infrastructure and Operations leader with 11+ years of experience managing secure, resilient, and highly available enterprise environments across on-premises, cloud, and hybrid platforms. Experienced in infrastructure modernization, virtualization, endpoint and identity management, service operations, and lifecycle management.
-
-Partners with executives and cross-functional teams to align technology priorities with business needs, optimize CapEx and OpEx, advance FOSS-first solutions, and strengthen operational resilience. Brings a practical approach to security through standards-aligned governance, risk management, security controls, vulnerability remediation, and collaboration with security teams.
-
-Currently exploring generative and agentic AI through self-hosted lab projects, including privacy-conscious, on-premises AI and GPU-enabled infrastructure.
-
 ---
 
 ### 🔧 Core Competencies
@@ -41,7 +35,7 @@ Currently exploring generative and agentic AI through self-hosted lab projects, 
 - **Cloud & Productivity:** AWS, Google Cloud, Microsoft Azure, Microsoft 365, Google Workspace, Lark Suite
 - **Networking & Security:** LAN, WAN, Wi-Fi, VLAN, VPN, firewalls, Ubiquiti, MikroTik, Fortinet, pfSense, OPNsense, endpoint security
 - **Identity & Endpoint Management:** Active Directory, Group Policy, Microsoft Entra, OpenLDAP, RADIUS, JumpServer, Microsoft Intune, Jamf, Mosyle, JumpCloud, Action1
-- **Governance & Service Management:** ISO/IEC 27001, ISO/IEC 27701 (PIMS), ISO/IEC 27002, NIST, SOC 2, COBIT, ITIL 4, Jira Service Management, ServiceNow, GLPI
+- **Governance & Service Management:** ISO/IEC 27001, ISO/IEC 27701 (PIMS), ISO/IEC 27002, NIST, SOC 2, ITIL 4, Jira Service Management, ServiceNow, GLPI
 - **Automation & Infrastructure as Code:** PowerShell, Bash, Terraform, Ansible, Packer, Jenkins, n8n
 
 ---
@@ -51,6 +45,7 @@ Currently exploring generative and agentic AI through self-hosted lab projects, 
 - **IT Infrastructure Manager** — **Zentara** *(2025–2026)* · Jakarta
 - **Senior IT Administrator** — **Glints** *(2022–2024)* · Jakarta
 - **IT Operations Manager** — **OnlinePajak** *(2019–2022)* · Jakarta
+- **Director of Foundation** — **CIM** *(2012-2017)* · Depok 
 
 ---
 
