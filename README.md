@@ -39,8 +39,8 @@
 * **IAM & PAM:** OpenLDAP, OAuth2/OIDC, RADIUS, JumpServer, Active Directory, Group Policy Object, Microsoft Entra,
 * **Endpoint Management & Security:** Apple Business, Action1, Jumpcloud, Jamf, NinjaOne, Mosyle,
 * **Shell Scripting:** Bash, Powershell, Command Prompt, 
-* **IaC, Automation, and CI/CD:** Ansible, Terraform, Jenkins, N8N, GitHub, GitLab, 
-* **PM, ITAM, and ITSM:** GLPI, Jira Service Management, Plane.IO, Wiki.js, BookStack, Snipe-IT
+* **IaC, Automation, and CI/CD:** Ansible, Terraform, Jenkins, n8n, GitHub, GitLab, 
+* **PM, ITAM, and ITSM:** Jira Service Management, ServiceNow, Plane.IO, Wiki.js, BookStack, Snipe-IT, GLPI, 
 * **Compliance:** ISO 27001:2022, ISO 27002:2022, NIST, SOC2, COBIT, 
 
 ---
@@ -64,19 +64,6 @@
 * **Google IT Support Specialization** – Google *(Nov 2021)*
 
 ---
-
-<details>
-<summary><h3>🎓 Licenses & Certifications</h3></summary>
-
-* **IT Project Manager** – IBM *(Dec 2026)*
-* **Information Security Analyst** – EC-Council *(Dec 2026)*
-* **Microsoft Cloud Support Associate** – Microsoft *(Nov 2026)*
-* **OpenStack Essentials** – Udemy *(Nov 2026)*
-* **Google Workspace Administrator** – Google Cloud *(Dec 2022)*
-* **ITIL® 4 Foundation** – Simplilearn *(May 2022)*
-* **Google IT Support Specialization** – Google *(Nov 2021)*
-
-</details>
 
 ### 🌟 About Me
 
