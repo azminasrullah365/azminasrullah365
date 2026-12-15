@@ -34,7 +34,7 @@
 * **Operating Systems:** Windows, MacOS, Linux, Android, IOS, 
 * **Cloud Suite:** Google Workspace, Microsoft 365 Business / Enterprise, Lark Suite,
 * **Cloud Infrastructure:** AWS, GCP, Azure,
-* **On-Premise Infrastructure:** Proxmox VE, VMware vSphere/ESXi, XCP-ng, UNRAID, Incus, Windows Server, Hyper-V, Docker, LXC, DAS, NAS,
+* **On-Premise Infrastructure:** Proxmox VE, VMware vSphere/ESXi, XCP-ng, UNRAID, Incus, OpenStack, Windows Server, Hyper-V, Docker, LXC, DAS, NAS,
 * **Network and Security:** Firewall, Unifi Dream Machine, Router, LAN, VLAN, WiFi, Network Access Control, IPAM,
 * **IAM & PAM:** OpenLDAP, OAuth2/OIDC, RADIUS, JumpServer, Active Directory, Group Policy Object, Microsoft Entra,
 * **Endpoint Management & Security:** Apple Business, Action1, Jumpcloud, Jamf, NinjaOne, Mosyle,
@@ -64,6 +64,19 @@
 * **Google IT Support Specialization** – Google *(Nov 2021)*
 
 ---
+
+<details>
+<summary><h3>🎓 Licenses & Certifications</h3></summary>
+
+* **IT Project Manager** – IBM *(Dec 2026)*
+* **Information Security Analyst** – EC-Council *(Dec 2026)*
+* **Microsoft Cloud Support Associate** – Microsoft *(Nov 2026)*
+* **OpenStack Essentials** – Udemy *(Nov 2026)*
+* **Google Workspace Administrator** – Google Cloud *(Dec 2022)*
+* **ITIL® 4 Foundation** – Simplilearn *(May 2022)*
+* **Google IT Support Specialization** – Google *(Nov 2021)*
+
+</details>
 
 ### 🌟 About Me
 
