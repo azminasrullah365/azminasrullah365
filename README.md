@@ -39,9 +39,8 @@
 * **IAM & PAM:** OpenLDAP, OAuth2/OIDC, RADIUS, JumpServer, Active Directory, Group Policy Object, Microsoft Entra,
 * **Endpoint Management & Security:** Apple Business, Action1, Jumpcloud, Jamf, NinjaOne, Mosyle,
 * **Shell Scripting:** Bash, Powershell, Command Prompt, 
-* **IaC, Automation, CI/CD:** Ansible, Terraform, Jenkins, N8N,
-* **Version Control:** GitHub, GitLab, 
-* **PM, ITAM, and ITSM:** GLPI, Jira Service Management, Wiki.js, BookStack, ISO/IEC 27001 & 27002, NIST, SOC 2, PowerShell, Bash, Terraform, Ansible, Packer
+* **IaC, Automation, and CI/CD:** Ansible, Terraform, Jenkins, N8N, GitHub, GitLab, 
+* **PM, ITAM, and ITSM:** GLPI, Jira Service Management, Plane.IO, Wiki.js, BookStack, Snipe-IT
 * **Compliance:** ISO 27001:2022, ISO 27002:2022, NIST, SOC2, COBIT, 
 
 ---
