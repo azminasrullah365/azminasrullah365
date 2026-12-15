@@ -1,64 +1,60 @@
-## 👋 Hi, Welcome to my GitHub! 
-              
-#### I'm an IT Enthusiast with specialties of IT Service Management / IT Assets Management / Identity & Access Management / Mobile Device Management / Mobile Applications Management / Remote Monitoring & Management.
+## 👋 Hi, Welcome to my GitHub!
+
+### I'm an IT Infrastructure & Operations Manager specializing in Hybrid Cloud Architecture, High-Availability Datacenter Ops, Zero Trust Security, Endpoint Management (MDM/UEM), and ISO 27001 / GRC Governance — with a strong preference for Free & Open-Source Software (FOSS).
 
 ---
 
 ### 🔧 Skills & Competencies
 
-![image](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) 
-![image](https://img.shields.io/badge/windows%20terminal-4D4D4D?style=for-the-badge&logo=windows%20terminal&logoColor=white) 
-![image](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) 
-![image](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![image](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white) 
-![image](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)
-![image](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![image](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
-![image](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![image](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![image](https://img.shields.io/badge/FreeNAS-343434?style=for-the-badge&logo=freenas&logoColor=white)
-![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![image](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-![image](https://img.shields.io/badge/DATADOG-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
-![image](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![image](https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white)
-![image](https://img.shields.io/badge/VMware-231f20?style=for-the-badge&logo=VMware&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![GNU Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![TrueNAS](https://img.shields.io/badge/TrueNAS-0095D5?style=for-the-badge&logo=truenas&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 
-Active Directory, Google Workspace, Ubuntu Server, TrueNAS, Hyper-V, MikroTik, Ubiquiti Unifi, Jamf, Mosyle, JumpCloud, NinjaOne, Jira Service Management, Slack Workflows
+* **Cloud & Productivity:** Google Workspace, AWS (IAM, EC2), GCP, Microsoft 365, Lark Suite
+* **Virtualization & Infra:** Proxmox VE, VMware vSphere/ESXi, XCP-ng, Hyper-V, Docker, LXC, TrueNAS, Ollama / Open WebUI
+* **Networking & Zero Trust:** Ubiquiti UniFi, MikroTik, OPNsense, pfSense, FortiGate, Sophos XG, Twingate, NetBird, Cloudflare Zero Trust
+* **IAM, PAM & Security:** Keycloak, OAuth2/OIDC, RADIUS, JumpServer, Microsoft Entra, Wazuh, Suricata, CrowdStrike Falcon, SentinelOne, Microsoft Defender
+* **MDM / UEM / RMM:** Action1, Mosyle, JumpCloud, Apple Business Manager, Microsoft Intune, Jamf Pro, NinjaOne
+* **ITSM, GRC & Automation:** GLPI, Jira Service Management, Wiki.js, BookStack, ISO/IEC 27001 & 27002, NIST, SOC 2, PowerShell, Bash, Terraform, Ansible, Packer
 
 ---
 
 ### 💼 Professional Experience
 
-**Senior IT Administrator**   
-**🏢Glints (2022–2024)** – Remote, Jakarta  
-
-**IT Operations Manager**  
-**🏢OnlinePajak (2019–2022)** – Remote, Jakarta  
-
+* **IT Infrastructure Manager** — 🏢 **Zentara** *(2025–2026)* – Jakarta
+* **Senior IT Administrator** — 🏢 **Glints** *(2022–2024)* – Jakarta
+* **IT Operations Manager** — 🏢 **OnlinePajak** *(2019–2022)* – Jakarta
 
 ---
 
-### 🎓 Certifications
+### 🎓 Licenses & Certifications
 
-- Google Cloud Digital Leader – Coursera
-- Google Workspace Administrator – Coursera
-- ITIL 4 – Simplilearn
-- Google IT Support Specialization – Coursera
-- CompTIA Security+ – Udemy
-- Red Hat Certified System Administrator (RHCSA 8) – Udemy
-- MD-101 Microsoft Modern Desktop Administrator
-- MS-100 / MS-101 Microsoft 365 (Identity, Security & Mobility)
-- Jira Basic Administration – LinkedIn Learning
-- Foundations of Project Management – Coursera
+* **IT Project Manager** – IBM *(Dec 2026)*
+* **Information Security Analyst** – EC-Council *(Dec 2026)*
+* **Microsoft Cloud Support Associate** – Microsoft *(Nov 2026)*
+* **OpenStack Essentials** – Udemy *(Nov 2026)*
+* **Google Workspace Administrator** – Google Cloud *(Dec 2022)*
+* **ITIL® 4 Foundation** – Simplilearn *(May 2022)*
+* **Google IT Support Specialization** – Google *(Nov 2021)*
 
 ---
 
 ### 🌟 About Me
 
-I’m driven by **data-oriented decision making**, always practicing a **client’s beginner mindset**, and continuously exploring modern IT technologies. My goal is to be **resourceful, adaptable**, and always ahead in infrastructure and IT governance.
+I’m driven by *priority-based and data-oriented decision making*, always practicing a *client’s beginner mindset*, and continuously exploring modern IT and self-hosted open-source technologies. My goal is to build resilient, secure, and cost-effective infrastructure while staying ahead in IT governance and Shadow IT mitigation.
 
----
-
-📫 **Let’s Connect!**  
-Feel free to explore my repositories or reach out via [LinkedIn](https://www.linkedin.com/in/azminasrullah/).
+📫 *Let’s Connect!* Feel free to explore my [repositories](https://github.com/azminasrullah365?tab=repositories), visit [azminasrullah365.space](https://azminasrullah365.space/), or reach out via [LinkedIn](https://www.linkedin.com/in/azminasrullah/).
