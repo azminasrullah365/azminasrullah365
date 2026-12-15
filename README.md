@@ -1,13 +1,13 @@
 ## 👋 Hi, Welcome to my GitHub!
 
-### I'm an IT Infrastructure & Operations Manager specializing in Hybrid Cloud Architecture, High-Availability Datacenter Ops, Zero Trust Security, Endpoint Management (MDM/UEM), and ISO 27001 / GRC Governance — with a strong preference for Free & Open-Source Software (FOSS).
 
+#### IT Infrastructure & Operations Manager
+#### System Administrator
 ---
 
 ### 🔧 Skills & Competencies
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
