@@ -1,7 +1,4 @@
-## 👋 Hi, Welcome to my GitHub!
-
-### 🧭 Roles
-#### IT Infrastructure & Operations Manager | System Administrator
+### IT Infrastructure & Operations Manager | System Administrator
 ---
 
 ### 🔧 Skills & Competencies
@@ -38,12 +35,14 @@
 * **Cloud Suite:** Google Workspace, Microsoft 365 Business / Enterprise, Lark Suite,
 * **Cloud Infrastructure:** AWS, GCP, Azure,
 * **On-Premise Infrastructure:** Proxmox VE, VMware vSphere/ESXi, XCP-ng, UNRAID, Incus, Windows Server, Hyper-V, Docker, LXC, DAS, NAS,
-* **Network:** Firewall, Unifi Dream Machine, Router, LAN, VLAN, WiFi, Network Access Control, IPAM,
+* **Network and Security:** Firewall, Unifi Dream Machine, Router, LAN, VLAN, WiFi, Network Access Control, IPAM,
 * **IAM & PAM:** OpenLDAP, OAuth2/OIDC, RADIUS, JumpServer, Active Directory, Group Policy Object, Microsoft Entra,
 * **Endpoint Management & Security:** Apple Business, Action1, Jumpcloud, Jamf, NinjaOne, Mosyle,
-* **Automation / IaC:** Ansible, Terraform, Jenkins, N8N,
+* **Shell Scripting:** Bash, Powershell, Command Prompt, 
+* **IaC, Automation, CI/CD:** Ansible, Terraform, Jenkins, N8N,
 * **Version Control:** GitHub, GitLab, 
-* **ITAM & ITSM, GRC & Automation:** GLPI, Jira Service Management, Wiki.js, BookStack, ISO/IEC 27001 & 27002, NIST, SOC 2, PowerShell, Bash, Terraform, Ansible, Packer
+* **PM, ITAM, and ITSM:** GLPI, Jira Service Management, Wiki.js, BookStack, ISO/IEC 27001 & 27002, NIST, SOC 2, PowerShell, Bash, Terraform, Ansible, Packer
+* **Compliance:** ISO 27001:2022, ISO 27002:2022, NIST, SOC2, COBIT, 
 
 ---
 
