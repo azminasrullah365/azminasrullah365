@@ -24,12 +24,16 @@
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 
-* **Cloud & Productivity:** Google Workspace, AWS (IAM, EC2), GCP, Microsoft 365, Lark Suite
-* **Virtualization & Infra:** Proxmox VE, VMware vSphere/ESXi, XCP-ng, Hyper-V, Docker, LXC, TrueNAS, Ollama / Open WebUI
-* **Networking & Zero Trust:** Ubiquiti UniFi, MikroTik, OPNsense, pfSense, FortiGate, Sophos XG, Twingate, NetBird, Cloudflare Zero Trust
-* **IAM, PAM & Security:** Keycloak, OAuth2/OIDC, RADIUS, JumpServer, Microsoft Entra, Wazuh, Suricata, CrowdStrike Falcon, SentinelOne, Microsoft Defender
-* **MDM / UEM / RMM:** Action1, Mosyle, JumpCloud, Apple Business Manager, Microsoft Intune, Jamf Pro, NinjaOne
-* **ITSM, GRC & Automation:** GLPI, Jira Service Management, Wiki.js, BookStack, ISO/IEC 27001 & 27002, NIST, SOC 2, PowerShell, Bash, Terraform, Ansible, Packer
+* **Operating Systems:** Windows, MacOS, Linux, Android, IOS, 
+* **Cloud Suite:** Google Workspace, Microsoft 365 Business / Enterprise, Lark Suite,
+* **Cloud Infrastructure:** AWS, GCP, Azure,
+* **On-Premise Infrastructure:** Proxmox VE, VMware vSphere/ESXi, XCP-ng, UNRAID, Incus, Windows Server, Hyper-V, Docker, LXC, DAS, NAS,
+* **Network:** Firewall, Unifi Dream Machine, Router, LAN, VLAN, WiFi, Network Access Control, IPAM,
+* **IAM & PAM:** OpenLDAP, OAuth2/OIDC, RADIUS, JumpServer, Active Directory, Group Policy Object, Microsoft Entra,
+* **Endpoint Management & Security:** Apple Business, Action1, Jumpcloud, Jamf, NinjaOne, Mosyle,
+* **Automation / IaC:** Ansible, Terraform, Jenkins, N8N,
+* **Version Control:** GitHub, GitLab, 
+* **ITAM & ITSM, GRC & Automation:** GLPI, Jira Service Management, Wiki.js, BookStack, ISO/IEC 27001 & 27002, NIST, SOC 2, PowerShell, Bash, Terraform, Ansible, Packer
 
 ---
 
