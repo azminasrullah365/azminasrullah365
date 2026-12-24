@@ -40,15 +40,6 @@
 
 ---
 
-### 💼 Professional Experience
-
-- **IT Infrastructure Manager** — **Zentara** *(2025–2026)* · Jakarta
-- **Senior IT Administrator** — **Glints** *(2022–2024)* · Jakarta
-- **IT Operations Manager** — **OnlinePajak** *(2019–2022)* · Jakarta
-- **Director of Foundation** — **CIM** *(2012-2017)* · Depok 
-
----
-
 ### 📌 Selected Outcomes
 
 - Maintained **99.8%+ uptime** across highly available virtualization clusters and failover environments.
