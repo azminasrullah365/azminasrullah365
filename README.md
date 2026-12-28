@@ -56,18 +56,6 @@ Building hands-on experience with self-hosted AI infrastructure, including Ollam
 
 ---
 
-### 🎓 Licenses & Certifications
-
-- **IT Project Manager** — IBM *(Dec 2026)*
-- **Information Security Analyst** — EC-Council *(Dec 2026)*
-- **Microsoft Cloud Support Associate** — Microsoft *(Nov 2026)*
-- **OpenStack Essentials** — Udemy *(Nov 2026)*
-- **Google Workspace Administrator** — Google Cloud *(Dec 2022)*
-- **ITIL® 4 Foundation** — Simplilearn *(May 2022)*
-- **Google IT Support Specialization** — Google *(Nov 2021)*
-
----
-
 ### 🌟 About Me
 
 I value accountable, people-centered IT leadership and believe security and service quality depend on ownership in day-to-day operations. I aim to build resilient, secure, and cost-conscious technology environments while developing collaborative, inclusive teams.
