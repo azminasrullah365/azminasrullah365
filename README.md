@@ -1,5 +1,4 @@
-### IT Infrastructure & Operations Manager
-**Enterprise Infrastructure • IT Operations • Security & Compliance**
+### IT Infrastructure & Operations Manager • Information Security Analyst
 
 ### 🔧 Tech Stack
 
